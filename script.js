@@ -8,14 +8,14 @@ document.addEventListener('DOMContentLoaded', () => {
       btnTerms: 'Terms and conditions',
       priceTitle: 'PRICE',
       priceSubtitle: 'Illustration',
-      tierHead: 'Headshot - 1,000 RUB',
-      tierHalf: 'HalfBody - 2,000 RUB',
-      tierFull: 'Fullbody - 3,000 RUB',
+      tierHead: 'Headshot - 500 RUB',
+      tierHalf: 'HalfBody - 1,000 RUB',
+      tierFull: 'Fullbody - 1,500 RUB',
       currencyNote: '(Payment accepted in any currency)',
-      addonBg: 'Background +500 - 1,500 RUB',
-      addonChar: 'Second character +100% of the price',
-      addonComm: 'Commercial use +70% of the price',
-      addonPriv: 'Private commission +50% of the price',
+      addonBg: 'Background +250 - 750 RUB',
+      addonChar: 'Second character +50% of the price',
+      addonComm: 'Commercial use +35% of the price',
+      addonPriv: 'Private commission +25% of the price',
       complexityNote: 'price may increase depending on complexity',
       drawScopePrice:
         '<strong>I DRAW:</strong> Anything! Any ideas, OCs, furry, humanoids, creatures &amp; custom concepts are welcome',
@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tos4:
         'Erasing my signature or claiming authorship is FORBIDDEN. Please credit me (<strong>MemASS</strong>) when using or posting the artwork.',
       tos5:
-        'I have the right to post finished works on my social networks and portfolio. Prohibition of publication (private commission) is negotiated separately and has an additional fee of 50%.',
+        'I have the right to post finished works on my social networks and portfolio. Prohibition of publication (private commission) is negotiated separately and has an additional fee of 25%.',
       tos6:
         "I'll be sending you the stages of the work (WIPs). Timely corrections at the sketch stage are free; major edits later may require an extra fee.",
       tos7:
@@ -56,14 +56,14 @@ document.addEventListener('DOMContentLoaded', () => {
       btnTerms: 'Условия заказа',
       priceTitle: 'ПРАЙС',
       priceSubtitle: 'Иллюстрация',
-      tierHead: 'Хедшот (по плечи) — 1 000 RUB',
-      tierHalf: 'Халфбоди (по пояс) — 2 000 RUB',
-      tierFull: 'Фуллбоди (в полный рост) — 3 000 RUB',
+      tierHead: 'Хедшот (по плечи) — 500 RUB',
+      tierHalf: 'Халфбоди (по пояс) — 1 000 RUB',
+      tierFull: 'Фуллбоди (в полный рост) — 1 500 RUB',
       currencyNote: '(Оплата принимается в любой валюте)',
-      addonBg: 'Фон +500 – 1 500 RUB',
-      addonChar: 'Второй персонаж +100% от стоимости',
-      addonComm: 'Коммерческое использование +70% от стоимости',
-      addonPriv: 'Приватный заказ (без публикации) +50% от стоимости',
+      addonBg: 'Фон +250 – 750 RUB',
+      addonChar: 'Второй персонаж +50% от стоимости',
+      addonComm: 'Коммерческое использование +35% от стоимости',
+      addonPriv: 'Приватный заказ (без публикации) +25% от стоимости',
       complexityNote: 'цена может увеличиться в зависимости от сложности',
       drawScopePrice:
         '<strong>Я РИСУЮ:</strong> Вообще всё! Любые идеи, ОС, фурри, гуманоидов, существ и нестандартные задумки',
@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tos4:
         'Стирать мою подпись или присваивать авторство ЗАПРЕЩЕНО. Пожалуйста, указывайте меня (<strong>MemASS</strong>) при публикации арта.',
       tos5:
-        'Я оставляю за собой право публиковать готовые работы в своих соцсетях и портфолио. Запрет на публикацию (приватный заказ) обсуждается отдельно и стоит +50%.',
+        'Я оставляю за собой право публиковать готовые работы в своих соцсетях и портфолио. Запрет на публикацию (приватный заказ) обсуждается отдельно и стоит +25%.',
       tos6:
         'Я отправляю этапы работы (WIP). Своевременные правки на этапе скетча бесплатны; крупные изменения на поздних этапах могут требовать доплаты.',
       tos7:
