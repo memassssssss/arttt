@@ -3,7 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MemASS — Commissions</title>
+  <title>MemASS - Commissions</title>
+  <meta
+    name="description"
+    content="Digital illustrator commission showcase, multilingual pricing, interactive order builder, and terms for MemASS."
+  />
+  <meta property="og:title" content="MemASS - Commissions" />
+  <meta
+    property="og:description"
+    content="Digital illustrator commission showcase, multilingual pricing, interactive order builder, and terms for MemASS."
+  />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -16,8 +26,10 @@
 
   <!-- ==================== LANGUAGE SWITCHER ==================== -->
   <div class="lang-switcher" role="group" aria-label="Language switcher">
-    <button type="button" class="lang-btn active" data-lang="en">EN</button>
-    <button type="button" class="lang-btn" data-lang="ru">RU</button>
+    <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+    <button type="button" class="lang-btn" data-lang="ua" aria-pressed="false">UA</button>
+    <button type="button" class="lang-btn" data-lang="kz" aria-pressed="false">KZ</button>
   </div>
 
   <!-- ==================== VIEW 1: HOME CARD ==================== -->
@@ -27,45 +39,217 @@
         <div class="home-hero">
           <img
             src="images/banner.jpg"
-            alt="Banner"
+            alt="MemASS pastel studio banner"
             class="hero-bg-img"
             data-placeholder="banner.jpg"
           />
           <div class="hero-overlay"></div>
 
-          <div class="hero-content">
-            <div class="avatar-ring">
-              <img
-                src="images/avatar.jpg"
-                alt="MemASS Avatar"
-                class="avatar-img"
-                data-placeholder="avatar.jpg"
-              />
-            </div>
+          <!-- Decorative pastel SVG layer -->
+          <svg
+            class="hero-decor-svg"
+            viewBox="0 0 1080 580"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <!-- Delicate corner framing brackets -->
+            <path
+              d="M36 74V36H74"
+              stroke="rgba(255, 248, 252, 0.45)"
+              stroke-width="1.4"
+              stroke-linecap="round"
+            />
+            <path
+              d="M1044 506V544H1006"
+              stroke="rgba(255, 248, 252, 0.45)"
+              stroke-width="1.4"
+              stroke-linecap="round"
+            />
+            <path
+              d="M1044 74V36H1006"
+              stroke="rgba(255, 248, 252, 0.28)"
+              stroke-width="1.2"
+              stroke-linecap="round"
+            />
+            <path
+              d="M36 506V544H74"
+              stroke="rgba(255, 248, 252, 0.28)"
+              stroke-width="1.2"
+              stroke-linecap="round"
+            />
 
-            <div class="hero-info">
-              <h1 class="artist-name">MEMASS</h1>
-              <p class="artist-role" data-i18n="role">DIGITAL ILLUSTRATOR</p>
-              <div class="status-block">
-                <p data-i18n="statusOpen">commissions are open</p>
-                <p data-i18n="statusSlots">slots available</p>
+            <!-- Subtle editorial curved arcs -->
+            <path
+              d="M-30 430C120 350 280 470 460 400C640 330 780 120 1110 155"
+              stroke="rgba(255, 244, 250, 0.22)"
+              stroke-width="1.2"
+              stroke-dasharray="5 7"
+            />
+            <circle
+              cx="812"
+              cy="286"
+              r="188"
+              stroke="rgba(255, 245, 250, 0.22)"
+              stroke-width="1.2"
+            />
+            <circle
+              cx="812"
+              cy="286"
+              r="214"
+              stroke="rgba(255, 245, 250, 0.14)"
+              stroke-width="1"
+              stroke-dasharray="4 6"
+            />
+
+            <!-- Pastel four-point stars -->
+            <path
+              d="M548 82L552 94L564 98L552 102L548 114L544 102L532 98L544 94L548 82Z"
+              fill="rgba(255, 249, 252, 0.65)"
+            />
+            <path
+              d="M976 112L979 120L987 123L979 126L976 134L973 126L965 123L973 120L976 112Z"
+              fill="rgba(255, 249, 252, 0.52)"
+            />
+            <path
+              d="M586 468L589.5 478L599.5 481.5L589.5 485L586 495L582.5 485L572.5 481.5L582.5 478L586 468Z"
+              fill="rgba(255, 249, 252, 0.58)"
+            />
+            <path
+              d="M112 462L114.5 469L121.5 471.5L114.5 474L112 481L109.5 474L102.5 471.5L109.5 469L112 462Z"
+              fill="rgba(255, 249, 252, 0.44)"
+            />
+          </svg>
+
+          <div class="hero-content">
+            <!-- Left column: Avatar, title, status badge, CTAs -->
+            <div class="hero-main">
+              <div class="hero-identity">
+                <div class="avatar-ring">
+                  <img
+                    src="images/avatar.jpg"
+                    alt="MemASS Avatar"
+                    class="avatar-img"
+                    data-placeholder="avatar.jpg"
+                  />
+                </div>
+
+                <div class="hero-title-group">
+                  <h1 class="artist-name">MEMASS</h1>
+                  <p class="artist-role" data-i18n="role">DIGITAL ILLUSTRATOR</p>
+                </div>
               </div>
 
-              <nav class="hero-nav">
-                <button type="button" class="pill-outline-btn" data-target="price">
-                  <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <div class="status-row">
+                <div class="status-badge">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span data-i18n="statusOpen">commissions are open</span>
+                </div>
+                <p class="status-slots" data-i18n="statusSlots">slots available</p>
+              </div>
+
+              <nav class="hero-nav" aria-label="Main sections">
+                <button type="button" class="hero-cta-btn primary" data-target="price">
+                  <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                     <polyline points="9 18 15 12 9 6"></polyline>
                   </svg>
                   <span data-i18n="btnPrice">Price and Examples</span>
                 </button>
 
-                <button type="button" class="pill-outline-btn" data-target="terms">
-                  <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <button type="button" class="hero-cta-btn secondary" data-target="terms">
+                  <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                     <polyline points="9 18 15 12 9 6"></polyline>
                   </svg>
                   <span data-i18n="btnTerms">Terms and conditions</span>
                 </button>
               </nav>
+            </div>
+
+            <!-- Right column: Asymmetric layered postcard collage -->
+            <div class="hero-collage" aria-label="Featured artwork previews">
+              <button
+                type="button"
+                class="collage-card collage-card-1"
+                data-lightbox-card
+                aria-label="Open artwork preview 1"
+              >
+                <span class="collage-frame">
+                  <img
+                    src="images/art1.jpg"
+                    alt="Commission Example 1"
+                    class="collage-img"
+                    data-placeholder="art1.jpg"
+                  />
+                  <span class="collage-zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="7"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </span>
+                </span>
+                <span class="collage-caption">
+                  <span class="collage-num">01</span>
+                  <span data-i18n="collageLabel1">Portrait</span>
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="collage-card collage-card-2"
+                data-lightbox-card
+                aria-label="Open artwork preview 2"
+              >
+                <span class="collage-frame">
+                  <img
+                    src="images/art2.jpg"
+                    alt="Commission Example 2"
+                    class="collage-img"
+                    data-placeholder="art2.jpg"
+                  />
+                  <span class="collage-zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="7"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </span>
+                </span>
+                <span class="collage-caption">
+                  <span class="collage-num">02</span>
+                  <span data-i18n="collageLabel2">Character</span>
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="collage-card collage-card-3"
+                data-lightbox-card
+                aria-label="Open artwork preview 3"
+              >
+                <span class="collage-frame">
+                  <img
+                    src="images/art3.jpg"
+                    alt="Commission Example 3"
+                    class="collage-img"
+                    data-placeholder="art3.jpg"
+                  />
+                  <span class="collage-zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="7"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </span>
+                </span>
+                <span class="collage-caption">
+                  <span class="collage-num">03</span>
+                  <span data-i18n="collageLabel3">Illustration</span>
+                </span>
+              </button>
             </div>
           </div>
         </div>
@@ -80,7 +264,7 @@
               aria-label="Telegram"
               title="Telegram @meemASSss"
             >
-              <svg viewBox="0 0 24 24" fill="currentColor">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M21.9 4.6c.2-.9-.6-1.6-1.5-1.3L2.6 10.2c-.9.3-.9 1.6.1 1.9l4.5 1.4 1.7 5.3c.2.7 1.1.9 1.6.4l2.5-2.5 4.9 3.6c.7.5 1.7.1 1.9-.7L21.9 4.6zM9.4 13.1l8.5-5.4-6.7 6.8-.3 3.2-1.4-4.2-.1-.4z"/>
               </svg>
             </a>
@@ -93,7 +277,7 @@
               aria-label="Twitter / X"
               title="Twitter / X (@mefffedrrron)"
             >
-              <svg viewBox="0 0 24 24" fill="currentColor">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
               </svg>
             </a>
@@ -106,12 +290,12 @@
               aria-label="Direct Message"
               title="DM @meemASSss"
             >
-              <svg viewBox="0 0 24 24" fill="currentColor">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
               </svg>
             </a>
           </div>
-          <p class="footer-credit">MemASS • Commissions</p>
+          <p class="footer-credit" data-i18n="footerCredit">MemASS - Commissions</p>
         </footer>
       </div>
     </div>
@@ -135,25 +319,203 @@
       </div>
 
       <div class="price-list">
-        <p class="price-tier" data-i18n="tierHead">Headshot - 500 RUB</p>
-        <p class="price-tier" data-i18n="tierHalf">HalfBody - 1,000 RUB</p>
-        <p class="price-tier" data-i18n="tierFull">Fullbody - 1,500 RUB</p>
+        <p class="price-tier" data-i18n="tierHead">Headshot - $8</p>
+        <p class="price-tier" data-i18n="tierHalf">HalfBody - $16</p>
+        <p class="price-tier" data-i18n="tierFull">Fullbody - $24</p>
         <p class="currency-note" data-i18n="currencyNote">(Payment accepted in any currency)</p>
 
         <div class="addons-list">
-          <p data-i18n="addonBg">Background +250 - 750 RUB</p>
+          <p data-i18n="addonBg">Background +$4 - $12</p>
           <p data-i18n="addonChar">Second character +50% of the price</p>
           <p data-i18n="addonComm">Commercial use +35% of the price</p>
-          <p data-i18n="addonPriv">Private commission +25% of the price</p>
+          <p data-i18n="addonPriv">Private commission (no posting) +25% of the price</p>
+          <p data-i18n="addonExtreme">Gore / dismemberment / extreme sensitive content +100% of the price</p>
         </div>
 
         <p class="complexity-note" data-i18n="complexityNote">price may increase depending on complexity</p>
 
         <p class="draw-scope">
-          <span class="dot">•</span>
+          <svg class="inline-diamond" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+            <path d="M6 0L12 6L6 12L0 6L6 0Z"/>
+          </svg>
           <span data-i18n-html="drawScopePrice"><strong>I DRAW:</strong> Anything! Any ideas, OCs, furry, humanoids, creatures &amp; custom concepts are welcome</span>
         </p>
       </div>
+
+      <!-- ==================== INTERACTIVE ORDER BUILDER ==================== -->
+      <section id="order-builder" class="order-builder" aria-labelledby="builder-heading">
+        <div class="builder-header">
+          <span class="builder-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 3L14.3 8.7L20 11L14.3 13.3L12 19L9.7 13.3L4 11L9.7 8.7L12 3Z" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <h3 id="builder-heading" class="builder-title" data-i18n="builderTitle">Order Builder</h3>
+          <p class="builder-subtitle" data-i18n="builderSubtitle">Configure your commission and send the ready summary straight to Telegram</p>
+        </div>
+
+        <div class="builder-body">
+          <!-- Step 1: Format -->
+          <fieldset class="builder-group">
+            <legend class="builder-legend" data-i18n="builderFormatLabel">1. Format</legend>
+            <div class="builder-option-grid">
+              <label class="option-card">
+                <input type="radio" name="order-format" value="headshot" checked />
+                <span class="option-card-inner">
+                  <span class="option-name" data-i18n="optHeadshot">Headshot</span>
+                  <span class="option-price" data-format-price="headshot">$8</span>
+                </span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="order-format" value="halfbody" />
+                <span class="option-card-inner">
+                  <span class="option-name" data-i18n="optHalfbody">HalfBody</span>
+                  <span class="option-price" data-format-price="halfbody">$16</span>
+                </span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="order-format" value="fullbody" />
+                <span class="option-card-inner">
+                  <span class="option-name" data-i18n="optFullbody">Fullbody</span>
+                  <span class="option-price" data-format-price="fullbody">$24</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Step 2: Background -->
+          <fieldset class="builder-group">
+            <legend class="builder-legend" data-i18n="builderBgLabel">2. Background</legend>
+            <div class="builder-option-grid">
+              <label class="option-card">
+                <input type="radio" name="order-bg" value="none" checked />
+                <span class="option-card-inner">
+                  <span class="option-name" data-i18n="optBgNone">Without background</span>
+                  <span class="option-price" data-bg-price="none">$0</span>
+                </span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="order-bg" value="simple" />
+                <span class="option-card-inner">
+                  <span class="option-name" data-i18n="optBgSimple">Simple background</span>
+                  <span class="option-price" data-bg-price="simple">+$4</span>
+                </span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="order-bg" value="detailed" />
+                <span class="option-card-inner">
+                  <span class="option-name" data-i18n="optBgDetailed">Detailed background</span>
+                  <span class="option-price" data-bg-price="detailed">+$12</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Step 3: Extra options -->
+          <fieldset class="builder-group">
+            <legend class="builder-legend" data-i18n="builderAddonsLabel">3. Additional options</legend>
+            <div class="builder-checkbox-list">
+              <label class="addon-check-row">
+                <input type="checkbox" name="order-addon" value="secondChar" />
+                <span class="custom-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <polyline points="3.5 8.5 6.8 11.8 12.8 4.8"></polyline>
+                  </svg>
+                </span>
+                <span class="addon-label-text" data-i18n="optAddonChar">Second character</span>
+                <span class="addon-rate">+50%</span>
+              </label>
+
+              <label class="addon-check-row">
+                <input type="checkbox" name="order-addon" value="commercial" />
+                <span class="custom-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <polyline points="3.5 8.5 6.8 11.8 12.8 4.8"></polyline>
+                  </svg>
+                </span>
+                <span class="addon-label-text" data-i18n="optAddonComm">Commercial use</span>
+                <span class="addon-rate">+35%</span>
+              </label>
+
+              <label class="addon-check-row">
+                <input type="checkbox" name="order-addon" value="privateComm" />
+                <span class="custom-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <polyline points="3.5 8.5 6.8 11.8 12.8 4.8"></polyline>
+                  </svg>
+                </span>
+                <span class="addon-label-text" data-i18n="optAddonPriv">Private commission (no posting)</span>
+                <span class="addon-rate">+25%</span>
+              </label>
+
+              <label class="addon-check-row">
+                <input type="checkbox" name="order-addon" value="extreme" />
+                <span class="custom-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <polyline points="3.5 8.5 6.8 11.8 12.8 4.8"></polyline>
+                  </svg>
+                </span>
+                <span class="addon-label-text" data-i18n="optAddonExtreme">Gore / dismemberment / extreme content</span>
+                <span class="addon-rate">+100%</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Step 4: Optional details -->
+          <div class="builder-group">
+            <p class="builder-legend" data-i18n="builderNotesLabel">4. Optional details</p>
+            <div class="builder-inputs">
+              <div class="input-field">
+                <label for="order-char-name" data-i18n="builderCharLabel">Character name</label>
+                <input
+                  id="order-char-name"
+                  type="text"
+                  maxlength="120"
+                  placeholder="Optional - e.g. Luna"
+                  data-i18n-placeholder="builderCharPlaceholder"
+                />
+              </div>
+
+              <div class="input-field">
+                <label for="order-idea" data-i18n="builderIdeaLabel">Brief idea / pose</label>
+                <textarea
+                  id="order-idea"
+                  rows="2"
+                  maxlength="500"
+                  placeholder="Optional - mood, pose, lighting, or details"
+                  data-i18n-placeholder="builderIdeaPlaceholder"
+                ></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Summary bar & Telegram CTA -->
+        <div class="builder-footer">
+          <div class="builder-total-box">
+            <span class="builder-total-label" data-i18n="builderTotalLabel">Estimated total</span>
+            <span id="order-total-value" class="builder-total-value">$8</span>
+            <span id="order-breakdown" class="builder-breakdown"></span>
+          </div>
+
+          <a
+            id="order-tg-btn"
+            href="https://t.me/meemASSss"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="builder-tg-btn"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M21.9 4.6c.2-.9-.6-1.6-1.5-1.3L2.6 10.2c-.9.3-.9 1.6.1 1.9l4.5 1.4 1.7 5.3c.2.7 1.1.9 1.6.4l2.5-2.5 4.9 3.6c.7.5 1.7.1 1.9-.7L21.9 4.6zM9.4 13.1l8.5-5.4-6.7 6.8-.3 3.2-1.4-4.2-.1-.4z"/>
+            </svg>
+            <span data-i18n="builderOrderBtn">Order in Telegram</span>
+          </a>
+        </div>
+      </section>
 
       <!-- Vertical Artwork Gallery -->
       <div class="gallery-stack">
@@ -197,7 +559,7 @@
         </a>
 
         <button type="button" class="home-pill-btn" data-target="home">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
             <polyline points="20 6 9 17 4 12"></polyline>
           </svg>
           <span data-i18n="btnHome">HOME</span>
@@ -214,7 +576,7 @@
             aria-label="Telegram"
             title="Telegram @meemASSss"
           >
-            <svg viewBox="0 0 24 24" fill="currentColor">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M21.9 4.6c.2-.9-.6-1.6-1.5-1.3L2.6 10.2c-.9.3-.9 1.6.1 1.9l4.5 1.4 1.7 5.3c.2.7 1.1.9 1.6.4l2.5-2.5 4.9 3.6c.7.5 1.7.1 1.9-.7L21.9 4.6zM9.4 13.1l8.5-5.4-6.7 6.8-.3 3.2-1.4-4.2-.1-.4z"/>
             </svg>
           </a>
@@ -227,7 +589,7 @@
             aria-label="Twitter / X"
             title="Twitter / X (@mefffedrrron)"
           >
-            <svg viewBox="0 0 24 24" fill="currentColor">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
             </svg>
           </a>
@@ -240,7 +602,7 @@
             aria-label="Direct Message"
             title="DM @meemASSss"
           >
-            <svg viewBox="0 0 24 24" fill="currentColor">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
             </svg>
           </a>
@@ -259,26 +621,28 @@
 
       <div class="terms-content">
         <ul class="order-checklist">
-          <li data-i18n="checkType">• Commission type: headshot / halfbody / fullbody</li>
-          <li data-i18n="checkName">• Character name:</li>
-          <li data-i18n="checkVibe">• Character personality / vibe:</li>
-          <li data-i18n="checkRefs">• References:</li>
-          <li data-i18n="checkExtras">• Extras: Pose, background, details, or any wild idea — whatever you think is important to tell me!</li>
+          <li data-i18n="checkType">- Commission type: headshot / halfbody / fullbody</li>
+          <li data-i18n="checkName">- Character name:</li>
+          <li data-i18n="checkVibe">- Character personality / vibe:</li>
+          <li data-i18n="checkRefs">- References:</li>
+          <li data-i18n="checkExtras">- Extras: Pose, background, details, or any wild idea - whatever you think is important to tell me!</li>
         </ul>
 
         <h3 class="terms-section-heading" data-i18n="tosHeading">TERMS AND CONDITIONS</h3>
 
         <p class="draw-scope terms-scope">
-          <span class="dot">•</span>
-          <span data-i18n-html="drawScopeTerms"><strong>I DRAW:</strong> Anything! Any ideas, OCs, furry, humanoids, creatures, complex scenes — literally whatever you want.</span>
+          <svg class="inline-diamond" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+            <path d="M6 0L12 6L6 12L0 6L6 0Z"/>
+          </svg>
+          <span data-i18n-html="drawScopeTerms"><strong>I DRAW:</strong> Anything! Any ideas, OCs, furry, humanoids, creatures, complex scenes - literally whatever you want.</span>
         </p>
 
         <div class="terms-paragraphs">
           <p data-i18n="tos1">I take a 100% prepayment and draw a sketch according to all your wishes.</p>
 
-          <p data-i18n="tos2">Payment is accepted in any currency (RUB, USD, EUR, etc.).</p>
+          <p data-i18n="tos2">Payment is accepted in any currency (USD, RUB, UAH, KZT, EUR, etc.).</p>
 
-          <p data-i18n="tos3">I don't do refunds after the work is complete.</p>
+          <p data-i18n="tos3">I do not do refunds after the work is complete.</p>
 
           <p data-i18n-html="tos4">
             Erasing my signature or claiming authorship is FORBIDDEN. Please credit me
@@ -287,20 +651,24 @@
 
           <p data-i18n="tos5">
             I have the right to post finished works on my social networks and portfolio.
-            Prohibition of publication (private commission) is negotiated separately and has an additional fee of 25%.
+            Prohibition of publication (private commission) is negotiated separately and has an additional fee of +25%.
           </p>
 
           <p data-i18n="tos6">
-            I'll be sending you the stages of the work (WIPs). Timely corrections at the sketch stage are free;
+            I will be sending you the stages of the work (WIPs). Timely corrections at the sketch stage are free;
             major edits later may require an extra fee.
           </p>
 
           <p data-i18n="tos7">
-            If you don't have a visual design or clear reference of the character, I can design one for you for an additional fee.
+            If you do not have a visual design or clear reference of the character, I can design one for you for an additional fee.
           </p>
 
           <p data-i18n-html="tos8">
             My maximum deadline is <strong>2 weeks</strong> (usually completed much faster!).
+          </p>
+
+          <p data-i18n="tos9">
+            Commissions featuring gore, dismemberment, or other extreme sensitive content include a +100% surcharge.
           </p>
         </div>
 
@@ -312,14 +680,16 @@
         </div>
 
         <p class="scam-warning">
-          <span class="dot">•</span>
-          <span data-i18n-html="scamWarning">Only this contact is official! If someone writes to you from another account with my name on it, remember — they are <span class="scam-red">SCAMMERS!</span></span>
+          <svg class="inline-diamond" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+            <path d="M6 0L12 6L6 12L0 6L6 0Z"/>
+          </svg>
+          <span data-i18n-html="scamWarning">Only this contact is official! If someone writes to you from another account with my name on it, remember - they are <span class="scam-red">SCAMMERS!</span></span>
         </p>
       </div>
 
       <div class="bottom-actions">
         <button type="button" class="home-pill-btn" data-target="home">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
             <polyline points="20 6 9 17 4 12"></polyline>
           </svg>
           <span data-i18n="btnHome">HOME</span>
@@ -336,7 +706,7 @@
             aria-label="Telegram"
             title="Telegram @meemASSss"
           >
-            <svg viewBox="0 0 24 24" fill="currentColor">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M21.9 4.6c.2-.9-.6-1.6-1.5-1.3L2.6 10.2c-.9.3-.9 1.6.1 1.9l4.5 1.4 1.7 5.3c.2.7 1.1.9 1.6.4l2.5-2.5 4.9 3.6c.7.5 1.7.1 1.9-.7L21.9 4.6zM9.4 13.1l8.5-5.4-6.7 6.8-.3 3.2-1.4-4.2-.1-.4z"/>
             </svg>
           </a>
@@ -349,7 +719,7 @@
             aria-label="Twitter / X"
             title="Twitter / X (@mefffedrrron)"
           >
-            <svg viewBox="0 0 24 24" fill="currentColor">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
             </svg>
           </a>
@@ -362,7 +732,7 @@
             aria-label="Direct Message"
             title="DM @meemASSss"
           >
-            <svg viewBox="0 0 24 24" fill="currentColor">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
             </svg>
           </a>
@@ -372,8 +742,13 @@
   </section>
 
   <!-- ==================== LIGHTBOX MODAL ==================== -->
-  <div id="lightbox" class="lightbox" aria-hidden="true">
-    <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button type="button" class="lightbox-close" aria-label="Close preview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
     <img id="lightbox-img" src="" alt="Full size artwork" />
   </div>
 
