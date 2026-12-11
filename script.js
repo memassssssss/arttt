@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tgCharName: 'Character name',
       tgIdea: 'Idea / pose',
       tgTotal: 'Estimated total',
-      orderTgLink: 'DM me on Telegram @meemASSss to order',
+      orderTgLink: 'DM me on Telegram @meow_arttt_meow to order',
       btnHome: 'HOME',
       termsTitle: 'Commission info',
       termsSubtitle: 'Send a message with the necessary info:',
@@ -204,7 +204,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tgCharName: 'Имя персонажа',
       tgIdea: 'Идея / поза',
       tgTotal: 'Примерный итог',
-      orderTgLink: 'Написать в Telegram @meemASSss для заказа',
+      orderTgLink: 'Написать в Telegram @meow_arttt_meow для заказа',
       btnHome: 'НА ГЛАВНУЮ',
       termsTitle: 'Инфо для заказа',
       termsSubtitle: 'Отправьте сообщение с нужной информацией:',
@@ -293,7 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tgCharName: 'Ім\'я персонажа',
       tgIdea: 'Ідея / поза',
       tgTotal: 'Орієнтовна сума',
-      orderTgLink: 'Написати в Telegram @meemASSss для замовлення',
+      orderTgLink: 'Написати в Telegram @meow_arttt_meow для замовлення',
       btnHome: 'НА ГОЛОВНУ',
       termsTitle: 'Інфо для замовлення',
       termsSubtitle: 'Надішліть повідомлення з потрібною інформацією:',
@@ -382,7 +382,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tgCharName: 'Кейіпкердің аты',
       tgIdea: 'Идея / поза',
       tgTotal: 'Шамамен сомасы',
-      orderTgLink: 'Тапсырыс беру үшін Telegram @meemASSss жазыңыз',
+      orderTgLink: 'Тапсырыс беру үшін Telegram @meow_arttt_meow жазыңыз',
       btnHome: 'БАСТЫ БЕТКЕ',
       termsTitle: 'Тапсырыс ақпараты',
       termsSubtitle: 'Қажетті мәліметтермен хабарлама жіберіңіз:',
@@ -643,7 +643,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (tgOrderBtn) {
       const encoded = encodeURIComponent(lines.join('\n'));
-      tgOrderBtn.href = `https://t.me/meemASSss?text=${encoded}`;
+      tgOrderBtn.href = `https://t.me/meow_arttt_meow?text=${encoded}`;
     }
   }
 
